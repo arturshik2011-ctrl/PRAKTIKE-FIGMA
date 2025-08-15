@@ -1,0 +1,72 @@
+.flag {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    border: 1px solid #ccc;
+    position: relative;
+    margin: 50px auto;
+}
+.circle1 {
+    width: 100px;
+    height: 100px;
+    background-color: #bc002d;
+    border-radius: 50%;
+    position: absolute;
+    top: 99px;
+    left: 150px;
+    transform: translate(-50%, -50%);
+}
+
+
+
+.flag1 {
+    width: 300px;
+    height: 200px;
+    position: relative;
+    border: 1px solid #000;
+}
+.stripe {
+    width: 100%;
+    position: absolute;
+    left: 0;
+}
+
+.top-red {
+    background-color: #ce1126;
+    height: 25%;
+    top: 0;
+}
+.middle-blue {
+    background-color: #002868;
+    height: 50%;
+    top: 25%;
+}
+.bottom-red {
+    background-color: #ce1126;
+    height: 25%;
+    bottom: 0;
+}
+.circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+
+.flag3 {
+    width: 300px;
+    height: 180px;
+    background-color: #006a4e;
+    position: relative;
+    border: 1px solid #000;
+}
+.circle5 {
+    width: 80px;
+    height: 80px;
+}

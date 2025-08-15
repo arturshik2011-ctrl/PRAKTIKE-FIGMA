@@ -1,0 +1,92 @@
+.menu-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 40px;
+  background-color: #e9eae3;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.menu-left {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+}
+
+.menu-left h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.menu-left p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.menu-buttons button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  border: 1px solid #555;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu-buttons .active {
+  background-color: #767564;
+  color: #fff;
+  border: none;
+}
+
+.menu-buttons button:hover {
+  background-color: #bbb;
+}
+
+
+.menu-right {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.menu-right img {
+  width: 100%;
+  height: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+
+.footer-info {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background-color: #a79b5d;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-info div {
+  margin: 10px;
+  max-width: 200px;
+}
+
+.footer-info h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.footer-info p {
+  font-size: 15px;
+  line-height: 1.6;
+}

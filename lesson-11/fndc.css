@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.form {
+    width: 400px;
+    background-color: #fff;
+    border: 2px solid #333;
+    padding: 30px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.form input {
+    width: 100%;
+    height: 40px;
+    padding: 0 20px;
+}
+
+.form input:not(:last-of-type) {
+    margin-bottom: 15px;
+}
+.form input:focus {
+    border: 1px solid #333;
+    outline: none;
+}
+
+.btn {
+    width: 300px;
+    margin-top: 30px;
+    height: 35px;
+    border: none;
+    background-color: #785AF2;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 15px;
+}
+
+.form a {
+    display: block;
+    text-align: center;
+}
+.form a:not(:last-of-type) {
+ margin-bottom: 20px;
+}
+
+
+.facebook {
+    margin-top: 30px        ;
+}
+
+.register {
+    width: 400px;
+    padding: 30px 0;
+    background-color: #fff;
+    border: 2px solid #333;
+}

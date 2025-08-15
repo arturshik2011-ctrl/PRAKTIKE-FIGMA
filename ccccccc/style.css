@@ -1,0 +1,131 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  width: min(90%, 1100px);
+  margin: 0 auto;
+}
+
+/* Подписка */
+.subscribe {
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+  background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 8px);
+}
+
+.subscribe-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subscribe-text h2 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.subscribe-text .small {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.subscribe-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+}
+
+.subscribe-text li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.subscribe-text li::before {
+  content: "▶";
+  font-size: 12px;
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+.subscribe-form form {
+  display: flex;
+  border: 1px solid #fff;
+  padding: 6px;
+}
+
+.subscribe-form input {
+  padding: 10px;
+  border: none;
+  flex: 1;
+}
+
+.subscribe-form button {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+/* Футер */
+.footer {
+  background: #f5f5f5;
+  padding-top: 30px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.footer-top h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-top a {
+  display: block;
+  color: #000;
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.footer-top p {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.pay-icon {
+  width: 40px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.socials a {
+  margin-right: 8px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  font-size: 12px;
+  padding: 15px 0;
+  color: #555;
+}
+
+.footer-bottom a {
+  color: inherit;
+  text-decoration: none;
+}

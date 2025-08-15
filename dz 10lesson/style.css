@@ -1,0 +1,31 @@
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fefaf8;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  .stat {
+    color: #222;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .stat-text {
+    font-size: 1rem;
+    color: #666;
+  }

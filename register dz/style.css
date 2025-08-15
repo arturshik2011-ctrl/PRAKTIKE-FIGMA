@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.modal {
+  width: 340px;
+  background: #fff;
+  padding: 20px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #3a9c54;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.tabs {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.tab {
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.tab.active {
+  color: #2f9e44;
+  font-weight: 600;
+}
+
+.divider {
+  margin: 0 6px;
+  color: #ccc;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  width: 100%;
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #777;
+  cursor: pointer;
+}
+
+.btn-green {
+  background: #2f9e44;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.or {
+  text-align: center;
+  margin: 20px 0;
+  color: #888;
+  font-size: 14px;
+  position: relative;
+}
+
+.or::before,
+.or::after {
+  content: "";
+  height: 1px;
+  background: #ddd;
+  position: absolute;
+  top: 50%;
+  width: 30%;
+}
+
+.or::before {
+  left: 0;
+}
+
+.or::after {
+  right: 0;
+}
+
+.btn-social {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.btn-social img {
+  width: 18px;
+  height: 18px;
+}
+
+.google img {
+  width: 18px;
+}
+
+.facebook img {
+  width: 18px;
+}

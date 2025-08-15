@@ -1,0 +1,35 @@
+.armenia {
+    width: 400px;
+    height: 300px;
+    margin: 10px auto;
+    border: 2px solid black;
+}
+
+.item-ar {
+    width: 100%;
+    height: 100px;
+    background-color: blue;
+}
+.item-ar:first-child {
+    background-color: red;
+}
+.item-ar:last-child {
+    background-color: gold;
+}
+
+.Bulgaria {
+    width: 400px;
+    height: 300px;
+    margin: 10px auto;
+}
+.item-bu {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(0, 150, 52);
+}
+.item-bu:first-child {
+    background-color: rgb(249, 255, 249);
+}
+.item-bu:last-child {
+    background-color: red;
+}
